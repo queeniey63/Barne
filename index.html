@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" style="background-color:#f7f4ec !important;">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Claim Your $750 Barnes &amp; Noble Gift Card Reward</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background-color: #f7f4ec !important; color-scheme: light !important; }
+
+  body {
+    background-color: #f7f4ec !important;
+    font-family: 'Inter', sans-serif;
+    color: #1d2b24;
+    display: flex;
+    justify-content: center;
+  }
+
+  .page { width: 100%; max-width: 480px; padding: 0 18px 40px; background: #f7f4ec; }
+
+  /* ── TOP BAR ── */
+  .topbar { display: flex; align-items: center; justify-content: space-between; padding: 22px 2px 16px; }
+  .logo-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px; font-weight: 700; color: #00563f; letter-spacing: 0.01em;
+  }
+  .pill {
+    font-size: 10px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase;
+    color: #00563f; border: 1.5px solid #00563f; border-radius: 99px; padding: 6px 12px; background: #fff;
+  }
+
+  /* ── OFFER VISUAL ── */
+  .visual {
+    position: relative; overflow: hidden; border-radius: 22px;
+    background: linear-gradient(140deg, #063a2b 0%, #00563f 55%, #1f7a5a 100%);
+    padding: 28px 24px; min-height: 220px;
+    display: flex; align-items: center;
+    box-shadow: 0 16px 40px rgba(0,86,63,0.34);
+    color: #fff;
+  }
+  .visual::before {
+    content: ''; position: absolute; right: -60px; top: -70px; width: 240px; height: 240px;
+    border-radius: 50%; background: radial-gradient(circle, rgba(214,176,98,0.28), transparent 70%);
+  }
+  .v-text { position: relative; z-index: 2; }
+  .v-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px; font-weight: 700; line-height: 1.1; color: #e6c785;
+  }
+  .v-amount {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 84px; font-weight: 700; line-height: 1; margin-top: 8px; letter-spacing: -1px;
+  }
+  .v-amount sup { font-size: 32px; vertical-align: super; color: #e6c785; margin-right: 3px; letter-spacing: 0; }
+  .v-label { font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(255,255,255,0.7); font-weight: 700; margin-top: 8px; }
+
+  .v-art { position: absolute; right: 8px; bottom: 14px; width: 46%; max-width: 190px; z-index: 1; }
+  .v-art svg { width: 100%; height: auto; display: block; }
+
+  /* ── HEADLINE ── */
+  .headline { text-align: center; padding: 26px 6px 4px; }
+  .headline h1 { font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600; line-height: 1.15; color: #1d2b24; }
+  .headline h1 em { font-style: italic; color: #00563f; }
+  .headline p { font-size: 14px; line-height: 1.6; color: #5f6d66; margin-top: 10px; }
+
+  /* ── STEPS ── */
+  .steps-title { text-align: center; font-size: 11px; font-weight: 800; letter-spacing: 0.22em; text-transform: uppercase; color: #9aa69f; margin: 28px 0 14px; }
+  .steps { display: flex; flex-direction: column; gap: 11px; }
+  .step {
+    background: #fff; border-radius: 16px; padding: 15px 16px;
+    display: flex; align-items: center; gap: 14px;
+    box-shadow: 0 3px 12px rgba(0,60,40,0.06); border: 1px solid #e6e9df;
+  }
+  .step-num {
+    width: 36px; height: 36px; border-radius: 50%; background: #00563f; color: #fff;
+    font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 19px;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .step-body { flex: 1; }
+  .step-body h3 { font-size: 14.5px; font-weight: 800; color: #1d2b24; margin-bottom: 2px; }
+  .step-body p { font-size: 12.5px; color: #75827b; line-height: 1.45; }
+  .tick {
+    width: 22px; height: 22px; border-radius: 50%; background: #e1f1e8; color: #00563f;
+    font-size: 13px; font-weight: 900; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+
+  /* ── CTA ── */
+  .cta-btn {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    width: 100%; padding: 19px; margin-top: 26px;
+    background: #00563f; color: #fff; text-decoration: none; border-radius: 15px;
+    font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 800;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    box-shadow: 0 10px 26px rgba(0,86,63,0.4);
+    transition: background .2s, transform .1s;
+  }
+  .cta-btn:hover { background: #003f2e; transform: translateY(-1px); }
+  .cta-btn:active { transform: translateY(0); }
+
+  /* ── FAQ ── */
+  .faq-title { text-align: center; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; margin: 36px 0 14px; color: #1d2b24; }
+  .faq-list { background: #fff; border: 1.5px solid #e6e9df; border-radius: 16px; overflow: hidden; }
+  .faq-item { border-bottom: 1px solid #eef0e8; }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-q {
+    width: 100%; background: #fff; border: none; padding: 17px 18px;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600; color: #1d2b24; text-align: left; cursor: pointer;
+  }
+  .faq-q .chev { color: #00563f; font-size: 18px; transition: transform .25s; flex-shrink: 0; }
+  .faq-item.open .chev { transform: rotate(180deg); }
+  .faq-a {
+    max-height: 0; overflow: hidden; padding: 0 18px;
+    font-size: 13px; line-height: 1.65; color: #6a7770;
+    transition: max-height .3s ease, padding .3s ease;
+  }
+  .faq-item.open .faq-a { max-height: 220px; padding: 0 18px 16px; }
+
+  .disclaimer { text-align: center; font-size: 11px; line-height: 1.6; color: #9aa69f; padding: 16px 16px 0; }
+
+  @media (prefers-color-scheme: dark) {
+    html, body, .page { background-color: #f7f4ec !important; color: #1d2b24 !important; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <span class="logo-text">Barnes &amp; Noble</span>
+    <div class="pill">Rewards Offer</div>
+  </div>
+
+  <!-- OFFER VISUAL -->
+  <div class="visual">
+    <div class="v-text">
+      <div class="v-brand">Barnes<br>&amp; Noble</div>
+      <div class="v-amount"><sup>$</sup>750</div>
+      <div class="v-label">Gift Card Reward</div>
+    </div>
+    <div class="v-art">
+      <svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- bottom book -->
+        <rect x="14" y="120" width="172" height="30" rx="4" fill="#7a2e2e"/>
+        <rect x="14" y="120" width="172" height="6" rx="3" fill="#964040"/>
+        <rect x="22" y="132" width="150" height="14" rx="2" fill="#f3ead2"/>
+        <rect x="16" y="126" width="10" height="24" fill="#5a1f1f"/>
+        <!-- middle book -->
+        <rect x="26" y="90" width="150" height="30" rx="4" fill="#d6b062"/>
+        <rect x="26" y="90" width="150" height="6" rx="3" fill="#e6c785"/>
+        <rect x="34" y="102" width="128" height="14" rx="2" fill="#f7f1df"/>
+        <rect x="28" y="96" width="10" height="24" fill="#b38f42"/>
+        <!-- top book -->
+        <rect x="40" y="60" width="124" height="30" rx="4" fill="#2f6f9a"/>
+        <rect x="40" y="60" width="124" height="6" rx="3" fill="#4a8cb8"/>
+        <rect x="48" y="72" width="104" height="14" rx="2" fill="#eef3f6"/>
+        <rect x="42" y="66" width="10" height="24" fill="#1f5278"/>
+        <!-- open book on top -->
+        <path d="M100 56 C 84 46, 62 46, 50 52 L 50 28 C 62 22, 84 22, 100 32 Z" fill="#fffdf6" stroke="#d9d2bd" stroke-width="1.5"/>
+        <path d="M100 56 C 116 46, 138 46, 150 52 L 150 28 C 138 22, 116 22, 100 32 Z" fill="#fffdf6" stroke="#d9d2bd" stroke-width="1.5"/>
+        <g stroke="#cfc8b2" stroke-width="1.5" stroke-linecap="round">
+          <line x1="60" y1="34" x2="90" y2="39"/><line x1="60" y1="41" x2="90" y2="46"/>
+          <line x1="110" y1="39" x2="140" y2="34"/><line x1="110" y1="46" x2="140" y2="41"/>
+        </g>
+        <!-- sparkle -->
+        <g fill="#e6c785">
+          <path d="M168 20 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5 z"/>
+          <path d="M28 40 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 z"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- HEADLINE -->
+  <section class="headline">
+    <h1>Your <em>$750 Barnes &amp; Noble</em><br>reward is waiting</h1>
+    <p>Follow the simple steps below to review the reward details and check your eligibility.</p>
+  </section>
+
+  <!-- STEPS -->
+  <div class="steps-title">How It Works</div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-body"><h3>Start here</h3><p>Tap the button below to get started.</p></div>
+      <div class="tick">✓</div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-body"><h3>Follow the instructions</h3><p>Submit your details and complete the required sponsored offers.</p></div>
+      <div class="tick">✓</div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-body"><h3>Continue to your reward</h3><p>Review the reward details and eligibility.</p></div>
+      <div class="tick">✓</div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <a href="https://giftclick.org/aff_c?offer_id=4348&aff_id=188450" target="_blank" rel="noopener" class="cta-btn">Get Started →</a>
+
+  <!-- FAQ -->
+  <h2 class="faq-title">Frequently Asked Questions</h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Who can participate?<span class="chev">⌄</span></button>
+      <div class="faq-a">The program is open to residents who meet the eligibility requirements shown on the offer page. Eligibility is confirmed after you submit your details.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What do I need to complete?<span class="chev">⌄</span></button>
+      <div class="faq-a">After you submit your details, you'll see a list of sponsored offers. Completing the required offers qualifies you for the reward.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Do the offers have any costs?<span class="chev">⌄</span></button>
+      <div class="faq-a">Some sponsored offers may require paid participation. Please read the terms of each offer carefully before you accept it.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Where can I use the gift card?<span class="chev">⌄</span></button>
+      <div class="faq-a">The gift card can be used toward eligible purchases at participating Barnes &amp; Noble stores and online, subject to the card's terms.</div>
+    </div>
+  </div>
+
+  <p class="disclaimer">Reward availability and eligibility may vary. Review the applicable terms and conditions.</p>
+
+</div>
+
+<script>
+  function toggleFaq(btn) {
+    var item = btn.closest('.faq-item');
+    var isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(el){ el.classList.remove('open'); });
+    if (!isOpen) item.classList.add('open');
+  }
+</script>
+</body>
+</html>
